@@ -1,0 +1,6 @@
+{
+  "name": "Teddyverse",
+  "description": "A cozy 3D teddy bear creation, fashion studio, beauty salon, virtual pet life simulator, dream house builder, mini-games, and photo studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
